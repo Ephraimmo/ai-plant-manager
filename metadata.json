@@ -1,0 +1,5 @@
+{
+  "name": "AI Plant Manager",
+  "description": "An application to manage your plants where you enter a plant's name and AI populates its care details like plant type, light requirements, and watering needs.",
+  "requestFramePermissions": []
+}
